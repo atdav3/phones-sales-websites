@@ -1,0 +1,38 @@
+# Database credentials
+ATHSHOP/MYSQL/connectmysql.php
+ATHSHOP/Admin/MYSQL/connectmysql.php
+
+# Upload files (nếu không muốn commit ảnh upload)
+# ATHSHOP/upload/*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# ZIP files (nếu có)
+*.zip
+
+# Node modules (nếu có)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
